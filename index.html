@@ -110,7 +110,7 @@
   <tbody>
     <tr><td>Contacts</td><td>Only when you tap to pick a person from your address book. The app reads names and phone numbers to show the picker; only the contact you select is saved into LendOrbit. Your address book is never uploaded or copied in full, and the app does not create, change or delete your phone's contacts.</td></tr>
     <tr><td>Camera</td><td>Only when you choose to take a photo of an item. The photo is saved in the app's private folder.</td></tr>
-    <tr><td>Photos and media / photo picker</td><td>Only when you choose an existing photo of an item. Only the photo you pick is copied into the app. The app does not scan, read or upload your gallery, audio or video files.</td></tr>
+    <tr><td>Photo picker (no permission)</td><td>When you choose an existing photo of an item, Android's system photo picker opens. Only the single photo you pick is shared with the app and copied into its private folder. The app has no permission to read your photo library, videos or audio files, and it cannot scan or upload your gallery.</td></tr>
     <tr><td>Notifications</td><td>To show due-date, overdue and daily summary reminders that you configure. Reminders are scheduled on your device; no push server is used.</td></tr>
     <tr><td>Run at startup</td><td>To restore your scheduled reminders after the phone restarts.</td></tr>
     <tr><td>Vibration</td><td>For haptic feedback when you tap.</td></tr>
@@ -123,7 +123,7 @@
   </tbody>
 </table>
 </div>
-<p>Some third-party software libraries included in the app declare additional permissions in the app's technical manifest (for example microphone, audio or video access, or drawing over other apps). <b>LendOrbit does not use these capabilities</b>: it never records audio, never reads your audio or video files and never draws over other apps, and Android will not grant these to the app without asking you first.</p>
+<p>The Android version of LendOrbit does not request microphone, audio, video, media-library, storage, contact-writing or "display over other apps" permissions. These are explicitly removed from the app's manifest, so the app has no technical ability to record audio, read your media files or draw over other apps.</p>
 
 <h2 id="automatic">6. Information collected automatically</h2>
 <p><b>By us:</b> nothing. LendOrbit has no analytics, no crash-reporting service of our own, no tracking pixels and no user accounts. We do not receive usage statistics, device identifiers or crash logs from your device.</p>
